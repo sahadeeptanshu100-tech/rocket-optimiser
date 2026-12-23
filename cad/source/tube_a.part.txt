@@ -1,0 +1,19 @@
+partdown 2
+part "Body tube A" {
+  material "Kraft paper" (density: 0.00068 g/mm3)
+  color "#f1ece0"
+  made by "spiral winding" then coat
+  or made by "roll wrapping" then coat, material "Kraft paper" (density: 0.00068 g/mm3)
+  param bore: length = 24.1 "Bore"
+  param wall: length = 0.33 "Wall"
+  param length: length = 233.2 "Tube length"
+  let od = bore + 2 * wall
+  // The body, turned from its wall section.
+  sketch section on xz { section = polygon([[bore / 2, 0], [od / 2, 0], [od / 2, length], [bore / 2, length]]) }
+  body = revolve(section, axis: y)
+  frame tail_end = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame aft = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame mouth = place(origin: [0, 0, length], z: [0, 0, 1], x: [1, 0, 0])
+  frame fin_seats = spin(place(origin: [od / 2 * cos(90 deg), od / 2 * sin(90 deg), 0], z: [cos(90 deg), sin(90 deg), 0], x: [0, 0, 1]), count: 3, about: z)
+  frame lug_seat = place(origin: [0, -od / 2 - 2.5, length / 2 - 15], z: [0, 0, 1], x: [1, 0, 0])
+}

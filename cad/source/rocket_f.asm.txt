@@ -1,0 +1,19 @@
+partdown 2
+assembly "F Final" {
+  use tube = part("tube_f.part")
+  use nose = part("nose_f.part")
+  joint nose_fit = fixed(tube.mouth, nose.seat, same_way: true)
+  use fins = part("fin_f.part", copies: 3)
+  joint fin_glue = fixed(tube.fin_seats, fins.root_line)
+  use motor = part("motor.part")
+  frame motor_at = place(origin: [0, 0, -5], z: [0, 0, 1], x: [1, 0, 0])
+  joint motor_fit = fixed(motor_at, motor.seat, same_way: true)
+  use altimeter = part("altimeter.part")
+  frame altimeter_at = place(origin: [0, 0, 149.70], z: [0, 0, 1], x: [1, 0, 0])
+  joint altimeter_fit = fixed(altimeter_at, altimeter.seat, same_way: true)
+  use parachute = part("parachute.part", d: 17.8, length: 80)
+  frame parachute_at = place(origin: [0, 0, 67.35], z: [0, 0, 1], x: [1, 0, 0])
+  joint parachute_fit = fixed(parachute_at, parachute.seat, same_way: true)
+  use ballast = part("ballast_f.part")
+  joint ballast_fit = fixed(tube.mouth, ballast.seat, same_way: true)
+}

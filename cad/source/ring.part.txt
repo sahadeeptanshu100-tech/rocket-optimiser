@@ -1,0 +1,13 @@
+partdown 2
+part "Centring ring" {
+  material "Fibre board" (density: 0.0003 g/mm3)
+  color "#b8956a"
+  made by laser
+  or made by cut, material "Fibre board" (density: 0.0003 g/mm3)
+  param od: length = 24.1 "Outside diameter"
+  param bore: length = 18.72 "Hole"
+  param thick: length = 2.4 "Thickness"
+  sketch plan on xy { outline = circle(d: od) - circle(d: bore) }
+  body = extrude(plan, thick)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

@@ -1,0 +1,13 @@
+partdown 2
+part "Launch lug" {
+  material "Kraft paper" (density: 0.00068 g/mm3)
+  color "#e6d3b0"
+  bought
+  designation "Paper launch lug, 5 mm OD x 30 mm"
+  param od: length = 5 "Outside diameter"
+  param bore: length = 4.2 "Bore for the launch rod"
+  param length: length = 30 "Length"
+  sketch plan on xy { outline = circle(d: od) - circle(d: bore) }
+  body = extrude(plan, length)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

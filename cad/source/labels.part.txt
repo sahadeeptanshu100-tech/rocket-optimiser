@@ -1,0 +1,23 @@
+partdown 2
+part "Plinth labels" {
+  material "Vinyl" (density: 0.0013 g/mm3)
+  color "#2f3640"
+  made by cut
+  // Name and simulated peak height of each rocket, stuck on the plinth's front.
+  sketch names on xz(95) {
+    name_a = text("A  CARD KIT", height: 8.5, font: bold, at: [-245, 17], align: center)
+    peak_a = text("276 m", height: 8.5, font: bold, at: [-245, 5], align: center)
+    name_b = text("B  PRINTED", height: 8.5, font: bold, at: [-135, 17], align: center)
+    peak_b = text("276 m", height: 8.5, font: bold, at: [-135, 5], align: center)
+    name_c = text("C  BOAT-TAIL", height: 8.5, font: bold, at: [-50, 17], align: center)
+    peak_c = text("388 m", height: 8.5, font: bold, at: [-50, 5], align: center)
+    name_d = text("D  SLIM GLASS", height: 8.5, font: bold, at: [120, 17], align: center)
+    peak_d = text("458 m", height: 8.5, font: bold, at: [120, 5], align: center)
+    name_e = text("E  STACKED", height: 8.5, font: bold, at: [225, 17], align: center)
+    peak_e = text("510 m", height: 8.5, font: bold, at: [225, 5], align: center)
+    name_f = text("F  FINAL", height: 8.5, font: bold, at: [35, 17], align: center)
+    peak_f = text("655 m", height: 8.5, font: bold, at: [35, 5], align: center)
+  }
+  letters = extrude(names, 0.6)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

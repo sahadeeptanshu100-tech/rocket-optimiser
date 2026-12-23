@@ -1,0 +1,19 @@
+partdown 2
+part "Display plinth" {
+  material "MDF" (density: 0.00075 g/mm3)
+  color "#e3e7ec"
+  made by saw then cnc_router then coat
+  or made by print, material "PLA"
+  param height: length = 30 "Height"
+  sketch plan on xy { outline = rect(610, 190, center: [-10, 0], corner: 10) }
+  base = extrude(plan, height)
+  soft_rim = chamfer(edges(base.top, base.sides), 2)
+  frame origin = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  post_holes = hole(base.top, at: [[-245, 50], [-135, 50], [-50, 50], [120, 50], [225, 50], [35, -50]], d: 7, depth: 10)
+  frame spot_a = place(origin: [-245, 50, height - 10], z: [0, 0, 1], x: [1, 0, 0])
+  frame spot_b = place(origin: [-135, 50, height - 10], z: [0, 0, 1], x: [1, 0, 0])
+  frame spot_c = place(origin: [-50, 50, height - 10], z: [0, 0, 1], x: [1, 0, 0])
+  frame spot_d = place(origin: [120, 50, height - 10], z: [0, 0, 1], x: [1, 0, 0])
+  frame spot_e = place(origin: [225, 50, height - 10], z: [0, 0, 1], x: [1, 0, 0])
+  frame spot_f = place(origin: [35, -50, height - 10], z: [0, 0, 1], x: [1, 0, 0])
+}

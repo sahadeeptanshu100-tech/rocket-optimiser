@@ -1,0 +1,10 @@
+partdown 2
+part "Nose ballast F" {
+  material "Modelling clay" (density: 0.0018 g/mm3)
+  color "#b98a5a"
+  made by form
+  // Clay pressed into the nose to move the balance point forward.
+  sketch half on xz { half = polygon([[0, 12.415], [7.391, 12.415], [6.314, 18.065], [0, 18.065]]) }
+  plug = revolve(half, axis: y)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

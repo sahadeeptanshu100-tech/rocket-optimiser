@@ -1,0 +1,16 @@
+partdown 2
+part "Display post" {
+  material "Acrylic" (density: 0.00119 g/mm3)
+  color "#c9d3dc"
+  made by turn
+  or made by print, material "PLA"
+  param height: length = 57 "Height to the motor's base"
+  // A slim rod with a shallow cup that the motor stands in.
+  sketch rod_plan on xy { rod = circle(d: 7) }
+  rod = extrude(rod_plan, height - 3)
+  sketch cup_plan on xy(height - 4) { cup = circle(d: 20.4) }
+  cup = extrude(cup_plan, 7)
+  seat_hole = hole(cup.top, at: [0, 0], d: 18.3, depth: 3)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame cup_floor = place(origin: [0, 0, height], z: [0, 0, 1], x: [1, 0, 0])
+}

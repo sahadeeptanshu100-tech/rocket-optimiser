@@ -1,0 +1,14 @@
+partdown 2
+part "Altimeter" {
+  material "Circuit board and battery" (density: 0.00143 g/mm3)
+  mass 8 g
+  com [0, 0, 17.5]
+  color "#3f8f5f"
+  bought
+  designation "Hobby-rocket altimeter, 16 x 10 x 35 mm, 8 g"
+  param length: length = 35 "Length"
+  // The corners are rounded so that it slides into the 18.4 bore.
+  sketch plan on xy { outline = rect(16, 10, corner: 1.2) }
+  body = extrude(plan, length)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

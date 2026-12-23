@@ -1,0 +1,42 @@
+{
+ "title": "Final fin, gust load",
+ "format": "2.127",
+ "target": 2,
+ "maxDeflection_mm": 1,
+ "body": "rocket_f.fins[0]",
+ "dependsOn": [
+  "rocket_f.fins"
+ ],
+ "partMaterial": "Carbon fibre laminate",
+ "partMade": {
+  "formedBy": "",
+  "mark": 3637985209,
+  "figuresMark": 2791680762,
+  "yieldWhenRun": 250,
+  "others": "d7gykes2166136261:0wlaq,1phc7,2exv5,2g46a 2k75f 7sonu 0 0 19.1 -20.5 0 12,3k52h,42uyh,86z9b,8p2cy,as6bg,cyjnx,f5gvg,fh292,fudz9,fvmp2,hc20d,huttk,i3uen,ijsta,kj430,kvqyi,n52lg,pj451,rwq9d,sc1jd,t8gl2,u5zyv,v3e92,yrfcp,zjlb3",
+  "ranOn": "d7gykes2166136261z 2635066743 2250101320 [0,0,1] 1995783087 2"
+ },
+ "partBox": [
+  [0,-0.35,-6],
+  [25,0.35,30]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "clamps": [
+  {
+   "name": "Glued root",
+   "faces": [
+    "fin flat [-1,0,0] from [0,-0.35,0] to [0,0.35,30] 0t7z-lpm3-95-@3pw0"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Air at 10 deg",
+   "faces": [
+    "fin flat [0,1,0] from [0,0.35,-2.35] to [25,0.35,29.53] 0t7z-lpm3-44-@edv4"
+   ],
+   "newtons": [0,-3.1,0]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+partdown 2
+part "Nose E" {
+  material "PLA" (density: 0.00124 g/mm3)
+  color "#ece6f5"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by thermoform, material "Polystyrene" (density: 0.00105 g/mm3)
+  param od: length = 19.06 "Outside diameter"
+  param bore: length = 18.4 "Tube bore"
+  param length: length = 38.1 "Nose length"
+  param wall: length = 0.8 in 0.6..2 "Shell wall"
+  param shoulder: length = 20 "Shoulder length"
+  // The von Karman curve, by its formula; u is its angle.
+  let ri_r = od / 2 - wall
+  let ri_l = length - 1 - 1.5 * wall
+  let outer = plot(u, from: 165, to: 0, count: 12, at: [od / 2 * sqrt(abs(u / 180 - sin(2 * u * 1 deg) / (2 * pi))), length * (1 + cos(u * 1 deg)) / 2])
+  let inner = plot(u, from: 15, to: 180, count: 12, at: [ri_r * sqrt(abs(u / 180 - sin(2 * u * 1 deg) / (2 * pi))), 1 + ri_l * (1 + cos(u * 1 deg)) / 2])
+  // A thin hollow shell, with a shoulder that plugs the tube.
+  sketch half on xz {
+    half = path([bore / 2 - wall, -shoulder], line([bore / 2, -shoulder]), line([bore / 2, 0]), line([od / 2, 0]), spline(outer), line([0, length - 1.5 * wall]), spline(inner), line([bore / 2 - wall, 1]))
+  }
+  shell_body = revolve(half, axis: y)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

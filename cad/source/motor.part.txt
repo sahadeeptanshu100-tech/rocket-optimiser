@@ -1,0 +1,15 @@
+partdown 2
+part "Motor stand-in" {
+  material "Paper-cased motor"  (density: 0.001297 g/mm3)
+  mass 23.1 g
+  com [0, 0, 35]
+  color "#c98b5a"
+  bought
+  designation "18 mm x 70 mm certified C-class hobby motor"
+  param d: length = 18 "Diameter"
+  param length: length = 70 "Length"
+  // rough: a plain solid that only shows the space a bought, certified motor takes.
+  sketch plan on xy { outline = circle(d: d) }
+  body = extrude(plan, length)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

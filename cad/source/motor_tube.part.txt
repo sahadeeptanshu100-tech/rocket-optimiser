@@ -1,0 +1,12 @@
+partdown 2
+part "Motor tube" {
+  material "Kraft paper" (density: 0.00068 g/mm3)
+  color "#c9a574"
+  made by "spiral winding" then cut
+  param bore: length = 18.05 "Bore"
+  param wall: length = 0.33 "Wall"
+  param length: length = 70 "Length"
+  sketch plan on xy { outline = circle(d: bore + 2 * wall) - circle(d: bore) }
+  body = extrude(plan, length)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

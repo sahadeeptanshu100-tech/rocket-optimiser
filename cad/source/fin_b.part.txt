@@ -1,0 +1,20 @@
+partdown 2
+part "Fin B" {
+  material "PLA" (density: 0.00124 g/mm3)
+  color "#e9c46a"
+  made by print
+  or made by laser, material "Acrylic" (density: 0.00119 g/mm3)
+  param root: length = 50 "Root chord"
+  param tip: length = 30 "Tip chord"
+  param span: length = 40 "Span"
+  param sweep: length = 45 "Leading-edge sweep"
+  param thick: length = 1.2 "Thickness"
+  // The fin's outline; its root edge is glued along the tube.
+  sketch plan on xz {
+    outline = polygon([[0, 0], [span, root - sweep - tip], [span, root - sweep], [0, root]])
+  }
+  fin = extrude(plan, thick, both: true)
+  // Rounded leading and trailing edges cut drag.
+  round_edges = fillet(edges(fin.start + fin.end, fin.side(edge[0]) + fin.side(edge[2])), 0.42 * thick, run_on: false)
+  frame root_line = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 0, 1])
+}

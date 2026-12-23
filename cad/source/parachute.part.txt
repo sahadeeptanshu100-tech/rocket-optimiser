@@ -1,0 +1,15 @@
+partdown 2
+part "Folded parachute" {
+  material "Plastic film and cord" (density: 0.00033 g/mm3)
+  mass 7 g
+  color "#e85d75"
+  bought
+  designation "Plastic parachute, 300 mm, with cord and wadding"
+  param d: length = 17.8 "Packed diameter"
+  param length: length = 80 "Packed length"
+  com [0, 0, length / 2]
+  sketch plan on xy { outline = circle(d: d) }
+  body = extrude(plan, length)
+  soft_ends = fillet(edges(body.top + body.bottom), 2)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

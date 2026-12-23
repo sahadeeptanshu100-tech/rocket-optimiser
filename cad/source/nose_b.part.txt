@@ -1,0 +1,23 @@
+partdown 2
+part "Nose B" {
+  material "PLA" (density: 0.00124 g/mm3)
+  color "#e9c46a"
+  made by print
+  or made by print(process: "SLS"), material "PA12"
+  or made by thermoform, material "Polystyrene" (density: 0.00105 g/mm3)
+  param od: length = 25.70 "Outside diameter"
+  param bore: length = 24.1 "Tube bore"
+  param length: length = 77.1 "Nose length"
+  param wall: length = 0.8 in 0.6..2 "Shell wall"
+  param shoulder: length = 20 "Shoulder length"
+  let ri_r = od / 2 - wall
+  let ri_l = length - 1 - wall
+  let outer = plot(u, from: 7.5, to: 90, count: 12, at: [od / 2 * cos(u * 1 deg), length * sin(u * 1 deg)])
+  let inner = plot(u, from: 82.5, to: 0, count: 12, at: [ri_r * cos(u * 1 deg), 1 + ri_l * sin(u * 1 deg)])
+  // A thin hollow shell, with a shoulder that plugs the tube.
+  sketch half on xz {
+    half = path([bore / 2 - wall, -shoulder], line([bore / 2, -shoulder]), line([bore / 2, 0]), line([od / 2, 0]), spline(outer), line([0, length - wall]), spline(inner), line([bore / 2 - wall, 1]))
+  }
+  shell_body = revolve(half, axis: y)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+}

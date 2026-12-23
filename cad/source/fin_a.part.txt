@@ -1,0 +1,18 @@
+partdown 2
+part "Fin A" {
+  material "Balsa" (density: 0.00017 g/mm3)
+  color "#d1495b"
+  made by laser then coat
+  or made by cut then coat, material "Balsa" (density: 0.00017 g/mm3)
+  param root: length = 50 "Root chord"
+  param tip: length = 20 "Tip chord"
+  param span: length = 40 "Span"
+  param sweep: length = 30 "Leading-edge sweep"
+  param thick: length = 2.56 "Thickness"
+  // The fin's outline; its root edge is glued along the tube.
+  sketch plan on xz {
+    outline = polygon([[0, 0], [span, root - sweep - tip], [span, root - sweep], [0, root]])
+  }
+  fin = extrude(plan, thick, both: true)
+  frame root_line = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 0, 1])
+}

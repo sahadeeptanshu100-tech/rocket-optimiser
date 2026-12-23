@@ -1,0 +1,301 @@
+rank,apogee_dt004,Tube material,Fin material,Nose shape,Nose length / diameter,Body bore (mm),Fin count,Fin span (mm),Fin planform,Fin edge,Finish,Boat-tail,Launch guide,Nose ballast (g),Body extension (mm)
+1,602.26416015625,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+2,602.26416015625,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+3,601.3950805664062,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+4,601.3950805664062,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+5,597.54345703125,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+6,597.54345703125,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+7,596.2062377929688,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+8,596.2062377929688,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+9,596.1388549804688,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+10,596.1388549804688,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+11,595.9562377929688,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+12,595.9562377929688,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+13,595.1884155273438,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+14,595.1884155273438,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+15,595.1322631835938,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+16,595.1322631835938,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+17,595.1185913085938,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+18,595.1185913085938,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+19,594.0791625976562,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+20,594.0791625976562,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+21,593.8457641601562,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+22,593.8457641601562,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+23,593.6871337890625,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+24,593.6871337890625,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+25,593.0536499023438,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+26,593.0536499023438,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+27,592.838623046875,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+28,592.838623046875,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+29,592.6805419921875,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+30,592.6805419921875,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+31,591.4384155273438,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+32,591.4384155273438,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+33,591.405029296875,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+34,591.405029296875,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+35,590.6869506835938,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+36,590.6869506835938,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+37,590.6793823242188,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+38,590.6793823242188,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+39,590.419189453125,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+40,590.419189453125,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+41,589.7545776367188,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+42,589.7545776367188,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+43,589.73095703125,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+44,589.73095703125,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+45,589.7061767578125,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+46,589.7061767578125,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+47,589.4044799804688,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+48,589.4044799804688,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+49,589.283203125,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+50,589.283203125,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+51,588.7713623046875,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+52,588.7713623046875,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+53,588.7329711914062,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+54,588.7329711914062,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+55,588.7064819335938,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+56,588.7064819335938,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+57,588.5194091796875,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+58,588.5194091796875,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+59,588.5048217773438,Kraft paper,Balsa,Cone,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+60,588.5048217773438,Kraft paper,Balsa,Cone,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+61,588.4102783203125,Carbon fibre,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+62,588.4102783203125,Carbon fibre,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+63,588.4011840820312,Kraft paper,Balsa,Von Karman,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+64,588.4011840820312,Kraft paper,Balsa,Von Karman,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+65,588.2840576171875,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+66,588.2840576171875,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+67,587.65234375,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+68,587.65234375,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+69,587.6176147460938,Kraft paper,Balsa,Ogive,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+70,587.6176147460938,Kraft paper,Balsa,Ogive,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+71,587.0074462890625,Kraft paper,Basswood,Ellipsoid,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+72,587.0074462890625,Kraft paper,Basswood,Ellipsoid,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+73,586.8519897460938,Kraft paper,Balsa,Ellipsoid,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+74,586.8519897460938,Kraft paper,Balsa,Ellipsoid,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+75,586.6740112304688,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+76,586.6740112304688,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+77,586.566650390625,Kraft paper,Basswood,Cone,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+78,586.566650390625,Kraft paper,Basswood,Cone,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+79,586.5538330078125,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+80,586.5538330078125,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+81,586.3380737304688,Kraft paper,Balsa,Cone,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+82,586.3380737304688,Kraft paper,Balsa,Cone,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+83,586.2275390625,Kraft paper,Basswood,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+84,586.2275390625,Kraft paper,Basswood,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+85,586.0662231445312,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+86,586.0662231445312,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+87,586.050048828125,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+88,586.050048828125,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+89,586.0050048828125,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+90,586.0050048828125,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+91,585.912841796875,Kraft paper,Fibreglass,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+92,585.912841796875,Kraft paper,Fibreglass,Ellipsoid,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+93,585.8505859375,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+94,585.8505859375,Kraft paper,Basswood,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+95,585.6981201171875,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+96,585.6981201171875,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+97,585.5614013671875,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+98,585.5614013671875,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+99,585.3946533203125,Kraft paper,Basswood,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+100,585.3946533203125,Kraft paper,Basswood,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+101,585.0721435546875,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+102,585.0721435546875,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+103,584.9249877929688,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+104,584.9249877929688,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+105,584.8888549804688,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+106,584.8888549804688,Kraft paper,Basswood,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+107,584.85205078125,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+108,584.85205078125,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+109,584.7591552734375,Kraft paper,Basswood,Von Karman,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+110,584.7591552734375,Kraft paper,Basswood,Von Karman,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+111,584.6865844726562,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+112,584.6865844726562,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+113,584.4371948242188,Kraft paper,Balsa,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+114,584.4371948242188,Kraft paper,Balsa,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+115,584.3193969726562,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+116,584.3193969726562,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+117,584.3019409179688,Kraft paper,Basswood,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+118,584.3019409179688,Kraft paper,Basswood,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+119,584.285400390625,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+120,584.285400390625,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+121,584.17333984375,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+122,584.17333984375,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+123,584.1386108398438,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+124,584.1386108398438,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+125,583.91259765625,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+126,583.91259765625,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+127,583.9059448242188,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+128,583.9059448242188,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+129,583.8652954101562,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+130,583.8652954101562,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+131,583.8043212890625,Kraft paper,Basswood,Ogive,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+132,583.8043212890625,Kraft paper,Basswood,Ogive,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+133,583.7735595703125,Kraft paper,Carbon fibre,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+134,583.7735595703125,Kraft paper,Carbon fibre,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+135,583.6969604492188,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+136,583.6969604492188,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+137,583.637939453125,Kraft paper,Balsa,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+138,583.637939453125,Kraft paper,Balsa,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+139,583.5505981445312,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+140,583.5505981445312,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+141,583.4884643554688,Kraft paper,Basswood,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+142,583.4884643554688,Kraft paper,Basswood,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+143,583.3942260742188,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+144,583.3942260742188,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+145,583.38671875,Kraft paper,Balsa,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+146,583.38671875,Kraft paper,Balsa,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+147,583.3079833984375,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+148,583.3079833984375,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+149,583.0765991210938,Kraft paper,Basswood,Ellipsoid,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+150,583.0765991210938,Kraft paper,Basswood,Ellipsoid,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+151,582.9390258789062,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+152,582.9390258789062,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+153,582.9026489257812,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+154,582.9026489257812,Kraft paper,Carbon fibre,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+155,582.8949584960938,Kraft paper,Balsa,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+156,582.8949584960938,Kraft paper,Balsa,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+157,582.8611450195312,Kraft paper,Carbon fibre,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+158,582.8611450195312,Kraft paper,Carbon fibre,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+159,582.8482666015625,Carbon fibre,Basswood,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+160,582.8482666015625,Carbon fibre,Basswood,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+161,582.7623901367188,Carbon fibre,Balsa,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+162,582.7623901367188,Carbon fibre,Balsa,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+163,582.6131591796875,Kraft paper,Carbon fibre,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+164,582.6131591796875,Kraft paper,Carbon fibre,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+165,582.587158203125,Kraft paper,Basswood,Cone,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+166,582.587158203125,Kraft paper,Basswood,Cone,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+167,582.5112915039062,Kraft paper,Balsa,Von Karman,5.0,18.4,4,20,Swept,Airfoil,Polished,25 mm,Tower,0,0
+168,582.5112915039062,Kraft paper,Balsa,Von Karman,5.0,18.4,4,20,Swept,Airfoil,Polished,None,Tower,0,0
+169,582.3856811523438,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+170,582.3856811523438,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+171,582.3824462890625,Kraft paper,Basswood,Von Karman,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+172,582.3824462890625,Kraft paper,Basswood,Von Karman,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+173,582.1028442382812,Kraft paper,Balsa,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+174,582.1028442382812,Kraft paper,Balsa,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+175,581.9674072265625,Carbon fibre,Basswood,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+176,581.9674072265625,Carbon fibre,Basswood,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+177,581.880859375,Carbon fibre,Balsa,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+178,581.880859375,Carbon fibre,Balsa,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+179,581.7029418945312,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+180,581.7029418945312,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+181,581.6757202148438,Kraft paper,Balsa,Von Karman,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+182,581.6757202148438,Kraft paper,Balsa,Von Karman,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+183,581.6641845703125,Kraft paper,Carbon fibre,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+184,581.6641845703125,Kraft paper,Carbon fibre,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+185,581.62158203125,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+186,581.62158203125,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+187,581.1854858398438,Kraft paper,Fibreglass,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+188,581.1854858398438,Kraft paper,Fibreglass,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+189,581.1722412109375,Kraft paper,Fibreglass,Ellipsoid,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+190,581.1722412109375,Kraft paper,Fibreglass,Ellipsoid,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+191,581.1578979492188,Fibreglass,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+192,581.1578979492188,Fibreglass,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+193,581.1220703125,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+194,581.1220703125,Kraft paper,Balsa,Von Karman,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+195,581.1006469726562,Kraft paper,Balsa,Ogive,5.0,18.4,4,20,Swept,Airfoil,Polished,25 mm,Tower,0,0
+196,581.1006469726562,Kraft paper,Balsa,Ogive,5.0,18.4,4,20,Swept,Airfoil,Polished,None,Tower,0,0
+197,581.0244140625,Kraft paper,Fibreglass,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+198,581.0244140625,Kraft paper,Fibreglass,Von Karman,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+199,581.007568359375,Kraft paper,Balsa,Ellipsoid,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+200,581.007568359375,Kraft paper,Balsa,Ellipsoid,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+201,580.9935913085938,Kraft paper,Basswood,Ogive,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+202,580.9935913085938,Kraft paper,Basswood,Ogive,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+203,580.889892578125,Kraft paper,Balsa,Von Karman,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+204,580.889892578125,Kraft paper,Balsa,Von Karman,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+205,580.746337890625,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+206,580.746337890625,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+207,580.6329345703125,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+208,580.6329345703125,Kraft paper,Basswood,Ellipsoid,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+209,580.6212158203125,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+210,580.6212158203125,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+211,580.5012817382812,Kraft paper,Balsa,Cone,3.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+212,580.5012817382812,Kraft paper,Balsa,Cone,3.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+213,580.4183959960938,Kraft paper,Basswood,Cone,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+214,580.4183959960938,Kraft paper,Basswood,Cone,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+215,580.40380859375,Kraft paper,Balsa,Cone,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+216,580.40380859375,Kraft paper,Balsa,Cone,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+217,580.3101196289062,Kraft paper,Balsa,Ogive,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+218,580.3101196289062,Kraft paper,Balsa,Ogive,5.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+219,580.2997436523438,Kraft paper,Printed PLA,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+220,580.2997436523438,Kraft paper,Printed PLA,Von Karman,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+221,580.2759399414062,Fibreglass,Balsa,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+222,580.2759399414062,Fibreglass,Balsa,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+223,580.214111328125,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+224,580.214111328125,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+225,580.1952514648438,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+226,580.1952514648438,Kraft paper,Balsa,Ogive,2.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+227,580.1915283203125,Kraft paper,Fibreglass,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+228,580.1915283203125,Kraft paper,Fibreglass,Ogive,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+229,580.092529296875,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+230,580.092529296875,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+231,580.0322265625,Kraft paper,Fibreglass,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+232,580.0322265625,Kraft paper,Fibreglass,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+233,580.0308837890625,Carbon fibre,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+234,580.0308837890625,Carbon fibre,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+235,579.9889526367188,Kraft paper,Balsa,Ogive,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+236,579.9889526367188,Kraft paper,Balsa,Ogive,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+237,579.8975830078125,Carbon fibre,Basswood,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+238,579.8975830078125,Carbon fibre,Basswood,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+239,579.8820190429688,Kraft paper,Basswood,Ellipsoid,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+240,579.8820190429688,Kraft paper,Basswood,Ellipsoid,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+241,579.8724365234375,Kraft paper,Carbon fibre,Cone,5.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+242,579.8724365234375,Kraft paper,Carbon fibre,Cone,5.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+243,579.8257446289062,Carbon fibre,Basswood,Von Karman,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+244,579.8257446289062,Carbon fibre,Basswood,Von Karman,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+245,579.7178344726562,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+246,579.7178344726562,Kraft paper,Basswood,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+247,579.697265625,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+248,579.697265625,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+249,579.6761474609375,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+250,579.6761474609375,Kraft paper,Balsa,Von Karman,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+251,579.6390991210938,Kraft paper,Fibreglass,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+252,579.6390991210938,Kraft paper,Fibreglass,Cone,5.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+253,579.552734375,Carbon fibre,Balsa,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+254,579.552734375,Carbon fibre,Balsa,Von Karman,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+255,579.4754028320312,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+256,579.4754028320312,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+257,579.3751220703125,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+258,579.3751220703125,Kraft paper,Fibreglass,Von Karman,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+259,579.2918090820312,Kraft paper,Printed PLA,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+260,579.2918090820312,Kraft paper,Printed PLA,Ogive,2.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+261,579.2470703125,Kraft paper,Carbon fibre,Von Karman,3.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,8,0
+262,579.2470703125,Kraft paper,Carbon fibre,Von Karman,3.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,8,0
+263,579.1578369140625,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+264,579.1578369140625,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+265,579.1388549804688,Carbon fibre,Basswood,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+266,579.1388549804688,Carbon fibre,Basswood,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+267,579.1324462890625,Carbon fibre,Carbon fibre,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,0,60
+268,579.1324462890625,Carbon fibre,Carbon fibre,Ogive,2.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,0,60
+269,578.9797973632812,Carbon fibre,Basswood,Ogive,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+270,578.9797973632812,Carbon fibre,Basswood,Ogive,2.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+271,578.8751831054688,Carbon fibre,Basswood,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+272,578.8751831054688,Carbon fibre,Basswood,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+273,578.6324462890625,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+274,578.6324462890625,Kraft paper,Balsa,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+275,578.6056518554688,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Clipped delta,Rounded,Polished,25 mm,Tower,0,60
+276,578.6056518554688,Kraft paper,Basswood,Cone,5.0,18.4,3,20,Clipped delta,Rounded,Polished,None,Tower,0,60
+277,578.5894165039062,Kraft paper,Balsa,Ellipsoid,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+278,578.5894165039062,Kraft paper,Balsa,Ellipsoid,2.0,18.4,4,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+279,578.58740234375,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+280,578.58740234375,Kraft paper,Basswood,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+281,578.5441284179688,Carbon fibre,Balsa,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,0,60
+282,578.5441284179688,Carbon fibre,Balsa,Ogive,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,0,60
+283,578.5437622070312,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,25 mm,Tower,8,0
+284,578.5437622070312,Kraft paper,Balsa,Ogive,3.0,18.4,3,20,Swept,Airfoil,Polished,None,Tower,8,0
+285,578.5164794921875,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,25 mm,Tower,0,0
+286,578.5164794921875,Kraft paper,Fibreglass,Ogive,2.0,18.4,3,30,Swept,Airfoil,Polished,None,Tower,0,0
+287,578.4663696289062,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,8,0
+288,578.4663696289062,Kraft paper,Carbon fibre,Ellipsoid,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,8,0
+289,578.3707885742188,Kraft paper,Carbon fibre,Cone,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+290,578.3707885742188,Kraft paper,Carbon fibre,Cone,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+291,578.2931518554688,Kraft paper,Balsa,Ellipsoid,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,25 mm,Tower,8,0
+292,578.2931518554688,Kraft paper,Balsa,Ellipsoid,3.0,18.4,3,20,Clipped delta,Airfoil,Polished,None,Tower,8,0
+293,578.2767333984375,Carbon fibre,Basswood,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+294,578.2767333984375,Carbon fibre,Basswood,Ogive,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+295,578.2681884765625,Kraft paper,Basswood,Ellipsoid,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,25 mm,Tower,0,0
+296,578.2681884765625,Kraft paper,Basswood,Ellipsoid,3.0,18.4,3,30,Clipped delta,Airfoil,Polished,None,Tower,0,0
+297,578.2674560546875,Carbon fibre,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,25 mm,Tower,0,60
+298,578.2674560546875,Carbon fibre,Carbon fibre,Von Karman,2.0,18.4,3,20,Swept,Rounded,Polished,None,Tower,0,60
+299,578.2625732421875,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,30,Swept,Rounded,Polished,25 mm,Tower,0,0
+300,578.2625732421875,Kraft paper,Carbon fibre,Von Karman,2.0,18.4,3,30,Swept,Rounded,Polished,None,Tower,0,0
