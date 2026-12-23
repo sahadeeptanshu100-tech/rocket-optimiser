@@ -56,4 +56,6 @@ These are study models. Have an experienced rocketeer check a design first, use 
 
 ## Credits
 
-Project by Deeptanshu. An AI assistant (Claude) wrote the code, ran the simulations, made the CAD models and drafted the paper. Drag methods follow the OpenRocket technical documentation. Thrust curves come from the open motor database that ships with OpenRocket. Code is under the MIT licence.
+Project by Deeptanshu. An AI assistant (Claude) wrote the code, ran the simulations, made the CAD models and drafted the paper. Drag methods follow the OpenRocket technical documentation. Thrust curves come from the open motor database that ships with OpenRocket. The code, results, CAD files and paper are under the MIT licence.
+
+The thrust curves in `data/motors.json` are third-party data and are not covered by that licence. They were read from the database bundled with [OpenRocket](https://openrocket.info), which takes its motor data from [ThrustCurve.org](https://www.thrustcurve.org). OpenRocket itself is GPL software and is not included here; `crosscheck/` needs your own copy. This project is not affiliated with OpenRocket, RocketPy or any motor maker.
